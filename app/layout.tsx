@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { Space_Grotesk, Sora } from 'next/font/google';
 import Script from 'next/script';
 import { Analytics } from '@vercel/analytics/next';
+import { SpeedInsights } from '@vercel/speed-insights/next';
 import './globals.css';
 
 const spaceGrotesk = Space_Grotesk({ subsets: ['latin'], variable: '--font-display' });
@@ -36,6 +37,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <div aria-hidden="true" className="ambient-bg" />
         <div className="app-shell">{children}</div>
         <Analytics />
+        <SpeedInsights />
       </body>
     </html>
   );
