@@ -32,7 +32,8 @@ export type HobbyPhoto = {
 export const aboutHighlights = [
   'Data Science major focused on Human-Centered Applications and product outcomes.',
   'Product Ops-oriented professional building and operating AI-enabled workflows.',
-  'Paid Student Support Assistant at ASU International Students & Scholars Center for 1+ year.',
+  'Currently Project Manager Intern at Pure Health Culture, leading a six-week Agile website redesign.',
+  'Program & Operations Analyst at ASU International Students & Scholars Center, managing 40+ programs and a $72K budget.',
   'Interned in Voice UI/UX Research & Design at AnKaSumMor, shaping conversational product experiences.',
   'Led operations for programs serving 800+ attendees across campus events and sessions.',
   'Coordinated vendors, stakeholders, and volunteers in high-visibility environments.',
@@ -186,35 +187,34 @@ export const secondaryProjects: SecondaryProject[] = [
 
 export const experienceTimeline = [
   {
-    role: 'AI Summit Operations Lead (Flagship)',
-    org: 'Arizona State University | International Students & Scholars Center',
-    period: '2025',
+    role: 'Project Manager Intern',
+    org: 'Pure Health Culture — Wellness Consulting',
+    period: 'Jul 2026 - Present',
     bullets: [
-      'Led end-to-end operations for the AI Summit with the Consulate General of India and AWS partner teams.',
-      'Drove cross-functional coordination across vendors, university offices, student organizations, and external stakeholders.',
-      'Built execution timelines, staffing plans, and contingency workflows for high-visibility event delivery.',
-      'Resolved real-time operational issues under high-pressure conditions while maintaining execution quality.'
+      'Leading planning and execution of a six-week Squarespace website redesign using Agile project management; coordinating cross-functional collaboration across Business Analysis, Data Analytics, UX/UI Design, Web Development, and QA teams.',
+      'Built and manage the full project plan in ClickUp including milestones, dependencies, sprint planning, and task assignments; facilitate kickoffs, weekly stand-ups, stakeholder reviews, and manage risk registers, decision logs, and feedback cycles.',
+      'Oversee the complete website development lifecycle from requirements gathering through design, content development, QA testing, analytics implementation (GA4, Search Console), and launch readiness.'
     ]
   },
   {
-    role: 'Student Support Assistant',
+    role: 'Program & Operations Analyst (Student)',
     org: 'International Students & Scholars Center, Arizona State University',
-    period: '2024 - Present',
+    period: 'Jan 2025 - May 2026',
     bullets: [
-      'Led large-scale program and event operations for 800+ participants with delivery ownership from planning through on-site execution.',
-      'Managed vendor coordination, logistics execution, contract-sensitive operations, and compliance requirements.',
-      'Directed and trained 25+ volunteers to ensure smooth on-site operations and rapid issue resolution.',
-      'Maintained cross-team communication rhythm to keep stakeholders aligned on execution milestones and dependencies.'
+      'Managed end-to-end operations for 40+ programs and a $72K budget: requirements gathering, stakeholder coordination, vendor management, financial operations (procurement, invoicing, reconciliation), and compliance documentation.',
+      'Built and maintained KPI dashboards and operational reports using SQL, Excel, and Tableau; presented data-driven insights and process improvement recommendations to senior leadership.',
+      'Led and mentored a 30-member team through high-volume program delivery; identified process gaps and implemented workflow improvements that reduced per-attendee cost 27% and scaled output 50% YoY.',
+      'Served as primary liaison across 10+ institutional and external partners (AWS, ASU Career Services, vendors, sponsors); gathered requirements, managed agreement timelines, and drove cross-functional execution.',
+      'Created and maintained SOPs, workflow documentation, and process maps; coordinated UAT for new processes and ensured deliverables met institutional standards before deployment.'
     ]
   },
   {
-    role: 'Intern Voice UI/UX Research & Design',
-    org: 'AnKaSumMor · Internship',
-    period: 'Jan 2022 - Apr 2022 · 4 mos',
+    role: 'Voice UI/UX Research Intern',
+    org: 'AnKaSumMor — Early-Stage AI Startup, Bangalore (Remote)',
+    period: 'Jan 2022 - Apr 2022',
     bullets: [
-      'Location: Bengaluru, Karnataka, India · Remote',
-      'Worked on conversational UX research and design for voice-first user journeys.',
-      'Tools and platforms: Actions Console (Google) and Voiceflow.'
+      'Gathered requirements and conducted user research for AI-powered commerce features; translated findings into product specifications and collaborated with product and engineering teams on delivery.',
+      'Tools and platforms: Figma, Voiceflow, Google Actions Console.'
     ]
   }
 ];
@@ -235,7 +235,7 @@ export const skills = {
     'Risk and Policy Gates'
   ],
   analytics: ['KPI Trees', 'Process Metrics', 'SQL Analysis', 'Dashboard Narratives', 'Experiment Readouts'],
-  tools: ['Jira', 'Notion', 'Figma', 'Tableau', 'Python', 'SQL', 'GitHub', 'Slack']
+  tools: ['ClickUp', 'Jira', 'Notion', 'Figma', 'Tableau', 'Python', 'SQL', 'GitHub', 'Slack', 'Squarespace', 'Google Workspace']
 };
 
 export const hobbyPhotos: HobbyPhoto[] = [
