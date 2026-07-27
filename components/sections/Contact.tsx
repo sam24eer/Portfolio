@@ -156,7 +156,7 @@ export default function Contact() {
               <button
                 type="submit"
                 disabled={submitState === 'sending'}
-                className="focus-ring mt-2 h-12 rounded-full border border-brand/55 bg-brand/20 px-5 text-sm font-semibold text-brandSoft transition hover:bg-brand/30 disabled:cursor-not-allowed disabled:opacity-70"
+                className="focus-ring mt-2 h-12 rounded-full border border-brand/55 bg-brand/20 px-5 text-sm font-semibold text-brandSoft transition hover:bg-brand/30 hover:shadow-glow disabled:cursor-not-allowed disabled:opacity-70 disabled:hover:shadow-none"
               >
                 {submitState === 'sending' ? 'Sending...' : 'Send message'}
               </button>

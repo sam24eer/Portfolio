@@ -83,7 +83,7 @@ export default function Hero() {
               transition={{ delay: 0.24, duration: 0.65 }}
               className="mt-10 flex flex-wrap gap-4"
             >
-              <a href="#projects" className="focus-ring inline-flex items-center gap-2 rounded-xl border border-brand/50 bg-brand/15 px-5 py-3 text-sm font-medium text-brandSoft transition hover:-translate-y-0.5 hover:bg-brand/25">
+              <a href="#projects" className="focus-ring inline-flex items-center gap-2 rounded-xl border border-brand/50 bg-brand/15 px-5 py-3 text-sm font-medium text-brandSoft transition hover:-translate-y-0.5 hover:bg-brand/25 hover:shadow-glow">
                 View Projects <ArrowDownRight size={16} />
               </a>
               <a href="/resume" className="focus-ring inline-flex items-center gap-2 rounded-xl border border-line bg-panel px-5 py-3 text-sm font-medium text-text transition hover:-translate-y-0.5 hover:border-brand/60">

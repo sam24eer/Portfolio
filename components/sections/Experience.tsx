@@ -24,7 +24,7 @@ export default function Experience() {
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: isNarrowMotion, amount: 0.4 }}
               transition={{ duration: isNarrowMotion ? 0.32 : 0.5, delay: isNarrowMotion ? 0 : index * 0.08 }}
-              className="relative mb-8 rounded-2xl border border-line bg-panel/70 p-5"
+              className="card-hover relative mb-8 rounded-2xl border border-line bg-panel/70 p-5"
             >
               <span className="absolute -left-[2.08rem] top-6 h-3 w-3 rounded-full bg-brand shadow-glow" />
               <p className="text-xs uppercase tracking-[0.2em] text-brandSoft">{entry.period}</p>
